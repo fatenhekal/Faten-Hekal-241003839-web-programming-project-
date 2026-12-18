@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+
+
+
+    <header>
+      <div class="top">
+        <div>
+          <h1 id="greeting"></h1>
+          <p id="clock"></p>
+        </div>
+        <button id="themeBtn" aria-label="Toggle dark or light theme">🌙</button>
+      </div>
+      <p id="quote" class="quote"></p>
+    </header>
+
+    <h2>Task Manager</h2>
+
+
+
+    <form id="taskForm">
+      <input type="text" id="taskInput" placeholder="New task..." aria-label="Task text">
+      <select id="prioritySelect" aria-label="Priority">
+        <option value="low">Low</option>
+        <option value="medium" selected>Medium</option>
+        <option value="high">High</option>
+      </select>
+      <input type="date" id="dateInput" aria-label="Due date">
+      <button type="submit">Add</button>
+    </form>
+
+
+    <section class="tools">
+      <input type="search" id="searchInput" placeholder="Search tasks..." aria-label="Search tasks">
+      <select id="sortSelect" aria-label="Sort tasks">
+        <option value="none">No sorting</option>
+        <option value="date">Sort by date</option>
+        <option value="priority">Sort by priority</option>
+        <option value="name">Sort by name</option>
+      </select>
+    </section>
+
+
+
+    <div class="filters">
+      <button class="filter active" data-filter="all">All</button>
+      <button class="filter" data-filter="active">Active</button>
+      <button class="filter" data-filter="done">Completed</button>
+    </div>
+
+
+
+    <div class="progress"><div id="bar"></div></div>
+    <p id="progressLabel">0%</p>
+
+    <ul id="taskList"></ul>
+
+
+    <footer>
+      <span id="counter"></span>
+      <button id="clearBtn">Clear Completed</button>
+    </footer>
+
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
